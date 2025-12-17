@@ -1,0 +1,136 @@
+body{
+  font-family: "Comfortaa", sans-serif;
+}
+.header{
+  background: blue;
+  color:white;
+  padding-left:25px;
+  font-size:large;
+}
+.input-form{
+  display:flex;
+  justify-content:space-around;
+  width:95%;
+  margin:auto;
+  border-radius:8px;
+ ; box-shadow:0px 0px 10px  blue;
+  margin-top:15px;
+  padding:25px 0px
+}
+#add-btn{
+background:  blue;
+width:50px;
+height:50px;
+border-radius:50%;
+font-weight:600;
+color:white;
+font-size:25px;
+}
+.inputs{
+  width:30%
+}
+.cards{
+  display:flex;
+  width:95%;
+  margin:auto;
+  justify-content: space-between;
+
+}
+.card{
+  background: blue;
+  color:white;
+  width: 18rem;
+}
+.card-body{
+  color:white;
+  
+}
+.transaction-table{
+  border:1px black solid;
+  width:95%;
+  margin:auto;
+  border-radius: 8px;
+  overflow:hidden;
+  margin-top: 30px;
+  font-weight:600;
+  box-shadow:0px 4px 4px rgba(0,0,0,0.5);
+  padding:0px;
+}
+#header-row{
+  background: blue; 
+}
+#header-row th{
+  padding:15px 10px;
+  color:white;
+}
+.delete-button,.delete-button:hover{
+  width:50px;
+  height:50px;
+  border-radius:50%;
+  background:rgb(216, 46, 46)
+}
+body {
+  margin: 0;
+}
+@media only screen and (max-width: 768px) {
+ .header{
+  background: black;
+  width:100%;
+}
+.input-form{
+  margin-top:10px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-around;
+  align-items:center;
+  gap:15px;
+   box-shadow:0px 0px 10px rgba(0,0,0,0.75);
+}
+.inputs{
+    width: 90%;               
+  }
+#add-btn{
+width:90%;
+height:50px;
+border-radius:8px;
+background: black;
+}
+.cards{
+  display:flex;
+  flex-wrap:wrap;
+  gap:15px;
+}
+.card{
+  background:black;
+  color:white;
+  height:150px;
+  width:150px;
+  text-align:justify;
+}
+.card-body h5 {
+         
+  font-size: 24px;
+  line-height: 1.2;
+  margin-bottom: 8px;
+}
+.card-body h1 {
+  font-size: 20px;
+  line-height: 1.2;
+}
+.card-body h1,
+.card-body h5 {
+  margin: 0;
+  padding: 0;
+}
+.card-body img {
+  width: 22px;
+  height: auto;
+}
+.transaction-table{
+  border:1px black;
+  box-shadow:0px 4px 4px rgba(0,0,0,0.5);
+}
+#header-row{
+  background:black; 
+}
+}
